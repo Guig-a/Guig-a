@@ -8,7 +8,21 @@
   <img alt="Software Engineer · Financeiro & ERP" src="https://img.shields.io/badge/Software_Engineer_%C2%B7_Financeiro_%26_ERP-18181b?style=flat">
 </picture>
 
-<h1>Guilherme Camargo</h1>
+<br><br>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=36&duration=1&pause=1000&color=FAFAFA&center=true&vCenter=true&width=480&height=48&repeat=false&lines=Guilherme+Camargo">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=36&duration=1&pause=1000&color=09090B&center=true&vCenter=true&width=480&height=48&repeat=false&lines=Guilherme+Camargo">
+    <img alt="Guilherme Camargo" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=36&duration=1&pause=1000&color=FAFAFA&center=true&vCenter=true&width=480&height=48&repeat=false&lines=Guilherme+Camargo">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=15&duration=2200&pause=1800&color=A1A1AA&center=true&vCenter=true&width=640&height=28&lines=%3E+financeiro+em+ERP+%C2%B7+backend+%26+produto;%3E+ERPs+%26+SaaS+%C2%B7+APIs+%26+integra%C3%A7%C3%B5es;%3E+IA+aplicada+%C2%B7+LangGraph+%26+RAG">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=15&duration=2200&pause=1800&color=52525B&center=true&vCenter=true&width=640&height=28&lines=%3E+financeiro+em+ERP+%C2%B7+backend+%26+produto;%3E+ERPs+%26+SaaS+%C2%B7+APIs+%26+integra%C3%A7%C3%B5es;%3E+IA+aplicada+%C2%B7+LangGraph+%26+RAG">
+    <img alt="financeiro em ERP · backend & produto" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=15&duration=2200&pause=1800&color=A1A1AA&center=true&vCenter=true&width=640&height=28&lines=%3E+financeiro+em+ERP+%C2%B7+backend+%26+produto;%3E+ERPs+%26+SaaS+%C2%B7+APIs+%26+integra%C3%A7%C3%B5es;%3E+IA+aplicada+%C2%B7+LangGraph+%26+RAG">
+  </picture>
+</p>
 
 <p>
   Construo software onde <strong>tecnologia, produto e negócio</strong> se encontram.<br>
@@ -17,10 +31,10 @@
 
 <p>
   <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2371717a" width="14" height="14" align="absmiddle" alt="" />
-  <sub>São Paulo, Brasil</sub>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <code>São Paulo, Brasil</code>
+  &nbsp;·&nbsp;
   <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2371717a" width="14" height="14" align="absmiddle" alt="" />
-  <sub>Aberto a oportunidades</sub>
+  <code>Aberto a oportunidades</code>
 </p>
 
 <p>
@@ -45,7 +59,7 @@
 
 <br>
 
-## Projetos em destaque
+## `01` Projetos em destaque
 
 <sub>Laboratórios que venho construindo em etapas para testar IA aplicada além de um prompt único — com controle de fluxo, limites claros e decisão observável.</sub>
 
@@ -86,7 +100,7 @@ Separei o trabalho em estado compartilhado — entrevistador, analista, revisor 
 
 <br>
 
-## Sobre mim
+## `02` Sobre mim
 
 Sou **Software Engineer** com experiência em **ERPs, plataformas SaaS, produtos white-label e sistemas de telefonia**, atuando principalmente no backend e na construção de soluções orientadas a negócio.
 
@@ -111,7 +125,7 @@ Minha atuação vai além do código: envolvo **visão de produto, arquitetura, 
 
 <br>
 
-## Como eu atuo
+## `03` Como eu atuo
 
 <sub>Engenharia e produto andando juntos — da descoberta do problema à arquitetura em produção.</sub>
 
@@ -174,7 +188,7 @@ Minha atuação vai além do código: envolvo **visão de produto, arquitetura, 
 
 <br>
 
-## Stack
+## `04` Stack
 
 <table>
 <tr>
